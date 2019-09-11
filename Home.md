@@ -1,1 +1,1 @@
-Welcome to the iu7_web wiki!
+[Лабораторная работа 1](lab_01)
